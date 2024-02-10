@@ -1,7 +1,6 @@
 ## Welcome to PokerPro wiki!
 
 ### Table of Contents:
-Your final project documentation should consist of these six parts:
 
 0. [Getting Started](https://github.com/mperform/007/wiki/0.-Getting-Started)
 1. [Model and Engine](https://github.com/mperform/007/wiki/1.-Model-and-Engine)
