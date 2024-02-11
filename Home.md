@@ -1,4 +1,4 @@
-## Welcome to PokerPro wiki!
+## Welcome to PokerPro Wiki!
 
 ### Table of Contents:
 
